@@ -1,0 +1,15 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Backups
+*.backup.*
+
+# Node modules and build artifacts
+node_modules
+dist/
